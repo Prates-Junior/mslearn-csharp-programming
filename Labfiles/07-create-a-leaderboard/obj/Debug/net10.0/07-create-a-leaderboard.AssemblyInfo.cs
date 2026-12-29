@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("07-create-a-leaderboard")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+202378cba4f4e943b5672d560367305c229cbd30")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+173f9cd147da496b371505b9a5733e4e6035da68")]
 [assembly: System.Reflection.AssemblyProductAttribute("07-create-a-leaderboard")]
 [assembly: System.Reflection.AssemblyTitleAttribute("07-create-a-leaderboard")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
